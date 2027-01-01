@@ -13,7 +13,7 @@ You control two Links, with controls modelled on the single-player mode of *Four
 
 ## Made with Claude
 
-This patch was made with **Claude**, Anthropic's AI model. Fraudelefix chose what the patch should do and tried it in play. Claude wrote the code, the test scripts and this documentation, and ran the automated tests. Please report anything that looks wrong: see [Testing](#testing) for what was and wasn't checked.
+This patch was made with Claude. Humans chose what the patch should do and tried it in play. Claude wrote the code, the test scripts and this documentation, and ran the automated tests. Please report anything that looks wrong: see [Testing](#testing) for what was and wasn't checked.
 
 ## Based on these projects
 
@@ -24,8 +24,6 @@ The solo rules could only be reproduced because other people had already taken t
 | [0jasonn/fsae](https://github.com/0jasonn/fsae) | Decompilation of *Four Swords Anniversary Edition*. Main reference for how the DS solo mode behaves, and for the meaning of the game's data |
 | [999sian/four-swords-anniversary-decomp](https://github.com/999sian/four-swords-anniversary-decomp) | Second decompilation of the same game, used as a cross-check |
 | [camthesaxman/zeldaalttp](https://github.com/camthesaxman/zeldaalttp) | Disassembly of the GBA game (USA). Used to find the matching code on the GBA side |
-
-An earlier hack, [Zelda Four Swords Solo on romhacking.net](https://www.romhacking.net/hacks/10626/), already made the game start with one player, and was the starting point for the idea. This is a separate patch: its code was written from scratch, and it adds the partner behaviour needed to get past the two-player puzzles.
 
 ## Features: GBA, DS and this patch
 
