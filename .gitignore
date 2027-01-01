@@ -1,0 +1,12 @@
+# never commit game files
+*.gba
+*.nds
+*.sav
+*.zip
+*.7z
+# build output
+src/*.o
+src/*.elf
+src/*.bin
+src/*.ld
+__pycache__/
