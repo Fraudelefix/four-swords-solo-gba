@@ -1,10 +1,15 @@
 # Four Swords Solo (GBA)
 
-Play the **Four Swords** half of *The Legend of Zelda: A Link to the Past & Four Swords* (Game Boy Advance) **alone**, with one console and no link cable.
+Play the **Four Swords** half of *The Legend of Zelda: A Link to the Past & Four Swords* (Game Boy Advance) **alone**, with one console and no link cable. Link cable multiplayer still works: you choose between the two in the game menu.
 
 You control two Links, with controls modelled on the single-player mode of *Four Swords Anniversary Edition* (Nintendo DSi). The stages, items and bosses are the ones from the GBA game: none of the DS version's extra content is added.
 
 <table>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/menu_alttp.png" alt="Game menu showing A Link to the Past"><br><b>A Link to the Past:</b> unchanged</td>
+<td align="center" valign="top" width="33%"><img src="docs/menu_solo.png" alt="Game menu showing Four Swords with the label SOLO"><br><b>Four Swords:</b> solo</td>
+<td align="center" valign="top" width="33%"><img src="docs/menu_cable.png" alt="Game menu showing Four Swords with the label LINK CABLE"><br><b>Four Swords:</b> multiplayer</td>
+</tr>
 <tr>
 <td align="center" valign="top" width="33%"><img src="docs/forest.png" alt="Green Link carrying the red Link in the forest"><br><b>Forest:</b> carry and throw your partner</td>
 <td align="center" valign="top" width="33%"><img src="docs/fire.png" alt="Both Links riding a rail cart over lava"><br><b>Fire:</b> ride the rail cart together</td>
@@ -250,8 +255,8 @@ The solo rules could only be reproduced because other people had already taken t
 <td width="230">Multiplayer</td>
 <td width="90" align="center">✅ cable</td>
 <td width="120" align="center">✅ wireless</td>
-<td width="80" align="center">❌</td>
-<td width="310">The patch takes over the link cable. Keep an unpatched copy for link cable multiplayer</td>
+<td width="80" align="center">✅ cable</td>
+<td width="310">Choose LINK CABLE in the game menu. Works with other patched or original cartridges of the same region</td>
 </tr>
 <tr>
 <td width="230">Medals of Courage</td>
@@ -302,7 +307,7 @@ python3 build.py USA /path/to/clean_usa.gba /path/to/patched_usa.gba
 
 | File | Contents |
 |---|---|
-| `src/solo.c` | The solo mode: partner behaviour, shared rules, display |
+| `src/solo.c` | The solo mode: partner behaviour, shared rules, display, game menu |
 | `src/hooks.s` | Entry points from the original game into the new code |
 | `src/region.h` | Addresses for the Europe and USA versions |
 | `src/build.py` | Compiles the code and inserts it into a clean ROM |
@@ -347,7 +352,13 @@ Always apply the patch to a clean ROM, even when updating a patch.
 
 ### 4. Play
 
-Choose **Four Swords** on the game selection screen and start as you would for multiplayer. The game believes a second console is connected, and you control both Links.
+On the **Choose a game** screen, press any direction to go through the three choices:
+
+- **A Link to the Past**
+- **Four Swords, SOLO:** you control both Links. No cable needed.
+- **Four Swords, LINK CABLE:** the original multiplayer. Each player needs a console and a cartridge. Patched and original cartridges can play together, but a Europe and a USA cartridge can't link, which is also true of the original game.
+
+Multiplayer has been tested with two players in an emulator, not yet on real consoles, nor with three or four players.
 
 ## Controls
 
@@ -375,7 +386,8 @@ Choose **Four Swords** on the game selection screen and start as you would for m
 | Problem | What to do |
 |---|---|
 | The patcher says the checksum is wrong | Your ROM isn't a clean Europe or USA copy, or it is already patched |
-| Real link cable multiplayer doesn't work | Expected. Use an unpatched copy for that |
+| The game asks you to connect other systems | You chose LINK CABLE. Turn the console off and on, then choose SOLO |
+| Two consoles don't link | All players must choose LINK CABLE, and all cartridges must be from the same region |
 | You are stuck in a room | Whistle to bring the partner back. If it still blocks you, open an issue with your version (Europe or USA), the stage and a screenshot |
 
 ---

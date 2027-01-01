@@ -5,6 +5,12 @@
 #define A_GAME      0x03006D80  /* game state */
 #define A_MAINSTATE 0x03006E10
 #define F_LINKUPD   0x0800C82C
+#define A_MENUTABLE 0x084A3580  /* what the "Choose a game" screen does in each of its states */
+#define F_MENUINIT  0x08030F71  /* 0: set the screen up */
+#define F_LINKINIT  0x0800C6FD  /* link port: start afresh */
+#define F_LINKSTOP  0x0800C7DD  /* link port: off */
+#define F_MENUSLIDE 0x080310B9  /* 1: the cards slide in */
+#define F_MENUKEYS  0x08031305  /* 4: wait for a key */
 #define F_UNPACK    0x08037F94
 #define F_CLASH     0x0803C05C
 #define F_SOUND     0x0800D52D
@@ -34,6 +40,12 @@
 #define A_GAME      0x03006C80
 #define A_MAINSTATE 0x03006D10
 #define F_LINKUPD   0x0800C54C
+#define A_MENUTABLE 0x08427948
+#define F_MENUINIT  0x080308F9
+#define F_LINKINIT  0x0800C41D
+#define F_LINKSTOP  0x0800C4FD
+#define F_MENUSLIDE 0x08030A41
+#define F_MENUKEYS  0x08030C8D
 #define F_UNPACK    0x08037750
 #define F_CLASH     0x0803B73C
 #define F_SOUND     0x0800D24D
@@ -64,6 +76,11 @@
 #define A_MAPORG    0x03000468
 #define A_MAPBUF    0x02016D90
 #define A_MAPDIRTY  0x02000028
+#define A_MODE      0x0203FFF8  /* SOLOMAGIC while solo mode runs; unused RAM */
+#define A_PICK      0x0203FFFC  /* the same, for the label shown in the menu */
+#define SOLOMAGIC   0x4F4C4F53
+#define A_MENUCARD  0x02016D62  /* card in front: 0 A Link to the Past, 1 Four Swords */
+#define A_NEWKEYS   0x03000BD0
 #define A_LOCAL     0x03000414  /* the player whose screen this is */
 #define A_COCKPIT   0x03000420
 #define A_OAM       0x03005E20

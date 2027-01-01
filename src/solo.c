@@ -48,7 +48,9 @@ typedef struct {
 } State;
 #define S (*(State *)A_STATE)
 #define FLOORS ((volatile u16 *)(A_STATE+0x180))      /* coloured floor cells: owner<<12 | cell */
-enum { MAXFLOORS=0x280/2 };
+enum { MAXFLOORS=0x270/2 };
+#define SOLO (R32(A_MODE)==SOLOMAGIC)                /* otherwise everything runs as in the original game */
+int isSolo(void){ return SOLO; }
 _Static_assert(sizeof(State)<=0x180,"State");
 
 static const s8 DX[4]={0,1,0,-1}, DY[4]={-1,0,1,0};
@@ -293,7 +295,7 @@ static void partnerColour(void);
 
 /* Floors over a pit that only their owner can see. The game hides those of everybody but green when it sets up a
    floor of the stage; remember them, and show those of the Link in use. */
-void recordFloor(u32 kind,u32 cell){ if(S.floors<MAXFLOORS) FLOORS[S.floors++]=(kind-0xf)<<12|cell; }
+void recordFloor(u32 kind,u32 cell){ if(SOLO&&S.floors<MAXFLOORS) FLOORS[S.floors++]=(kind-0xf)<<12|cell; }
 static void showFloors(void){
     int i,want=S.lead?S.colour+1:0; u32 src;
     if(!S.floors||S.floorLead==want||R8(A_PAUSE)) return;
@@ -419,7 +421,7 @@ u32 linkUpdate(u32 *rx){
     if(*(u8 *)rx==0x50) for(i=1;i<6;i++) ((u16 *)(rx+5))[i]=0;
     return 0x8383;
 }
-int soloTogether(void){ return S.ready&&S.together; }
+int soloTogether(void){ return SOLO&&S.ready&&S.together; }
 
 #define RINGVRAM 0x06017000                 /* 4 sprite tiles the game leaves empty */
 /* The ring around the item in use, in the colour of that Link. Made from the corner of the grey frame, mirrored
@@ -452,6 +454,7 @@ void iconGfx(void){ S.icon[0]=S.icon[1]=0xff; }
 /* Before the objects move. The game shows some things only on the screen of one player, and plays some messages only
    there: for as long as the objects run, that is the Link in use. Enemies leave a partner who walks along alone. */
 void beforeObjects(void){
+    if(!SOLO) return;
     static const u8 AIM[][2]={{3,0x64},{5,0x64},{7,0x64},{0x12,0x58},{0x26,0x64},{0x28,0x64}};
     Ent *e=(Ent *)A_ENTITIES,*me,*other; int i,j,n=0,o=S.lead^1;
     if(!S.ready) return;
@@ -473,6 +476,7 @@ void beforeObjects(void){
 }
 /* after the objects have moved, before they are drawn */
 void afterObjects(void){
+    if(!SOLO) return;
     Ent *e=(Ent *)A_ENTITIES; int i,n=0;
     R8(A_LOCAL)=0;
     if(!S.ready) return;
@@ -526,6 +530,7 @@ void iconObj(u32 page){
    seated picture of another one, held still. */
 enum { SIT=0xbb, SITDOWN=0x14 };
 void idlePose(Ent *e,Link *l){
+    if(!SOLO) return;
 #ifdef POSETEST
     if(e->type==1&&R16(0x0203FD00)!=0xffff) l->motion=R16(0x0203FD00);
 #else
@@ -565,4 +570,65 @@ static void partnerColour(void){
         o[0]=d[0]; o[1]=d[1]; o[0x80]=d[2]; o[0x81]=d[3];
       }
       S.redraw=4; }
+}
+
+/* ---- "Choose a game" ----
+   The screen has two cards. Four Swords now has two positions, told apart by a label painted on its card:
+   A Link to the Past, Four Swords SOLO, Four Swords LINK CABLE. */
+#define PICK (R32(A_PICK)==SOLOMAGIC)
+static const u8 FONT[][8]={                              /* 7 pixels wide, leftmost pixel = 0x40 */
+    {0x3E,0x63,0x60,0x3E,0x03,0x03,0x63,0x3E},   /* S */
+    {0x3E,0x63,0x63,0x63,0x63,0x63,0x63,0x3E},   /* O */
+    {0x60,0x60,0x60,0x60,0x60,0x60,0x60,0x7F},   /* L */
+    {0x3F,0x0C,0x0C,0x0C,0x0C,0x0C,0x0C,0x3F},   /* I */
+    {0x63,0x73,0x7B,0x7F,0x6F,0x67,0x63,0x63},   /* N */
+    {0x63,0x66,0x6C,0x78,0x78,0x6C,0x66,0x63},   /* K */
+    {0x3E,0x63,0x60,0x60,0x60,0x60,0x63,0x3E},   /* C */
+    {0x1C,0x36,0x63,0x63,0x7F,0x63,0x63,0x63},   /* A */
+    {0x7E,0x63,0x63,0x7E,0x63,0x63,0x63,0x7E},   /* B */
+    {0x7F,0x60,0x60,0x7E,0x60,0x60,0x60,0x7F},   /* E */
+    {0,0,0,0,0,0,0,0}};
+static const u8 TEXT[2][11]={{2,3,4,5,10,6,7,8,2,9,255},{0,1,2,1,255}};
+/* colour of one pixel of the label in the palette of the card, 0 = the card shows */
+static int labelPixel(const u8 *s,int x,int y){
+    int n=0,w,x0,i,c; while(s[n]!=255) n++;
+    w=n*8+11; x0=(96-w)/2; x-=x0; y-=2;
+    if(x<0||x>=w||y<0||y>13) return 0;
+    if((x==0||x==w-1)&&(y==0||y==13)) return 0;
+    if(x==0||x==w-1||y==0||y==13) return 14;
+    x-=6; y-=3; if(x<0||y<0||y>7) return 1;
+    i=x>>3; c=x&7; if(i>=n||c==7) return 1;
+    return FONT[s[i]][y]&(0x40>>c)?(y<4?15:13):1;
+}
+enum { LTILE=0x1C0, LCOL=5, LROW=12 };                   /* free tiles; 12x2 cells at the bottom of the card */
+static void menuLabel(int force){
+    volatile u16 *map=(volatile u16 *)0x0600D800; const u8 *s=TEXT[PICK]; int cx,cy,x,y;
+    if(!force&&map[LROW*32+LCOL]==(0x9000|LTILE)) return;
+    for(cy=0;cy<2;cy++) for(cx=0;cx<12;cx++){
+        int cell=(LROW+cy)*32+LCOL+cx, t=LTILE+cy*12+cx;
+        for(y=0;y<8;y++){
+            u32 v=R32(0x06000000+(cell+1)*32+y*4);       /* the picture of the card uses its tiles in order */
+            for(x=0;x<8;x++){ u32 c=labelPixel(s,cx*8+x,cy*8+y); if(c) v=(v&~(15u<<x*4))|c<<x*4; }
+            R32(0x06000000+t*32+y*4)=v;
+        }
+        map[cell]=0x9000|t;
+    }
+}
+static void pick(int solo){ R32(A_PICK)=solo?SOLOMAGIC:0; menuLabel(1); }
+/* Solo mode starts when it is chosen, not before: on this screen the link port works as in the original game. */
+void menuInit(void){
+    if(SOLO){ R32(A_MODE)=0; ((void(*)(void))F_LINKINIT)(); }
+    ((void(*)(void))F_MENUINIT)();
+}
+void menuSlide(void){
+    if(!PICK||R16(0x0600D800+(LROW*32+LCOL)*2)!=(0x9000|LTILE)) pick(1);
+    ((void(*)(void))F_MENUSLIDE)();
+}
+void menuKeys(void){
+    u16 k=R16(A_NEWKEYS); int next=k&(KRIGHT|KDOWN), card=R8(A_MENUCARD);
+    if(k&KDIR){
+        if(!card) pick(next!=0);                         /* from A Link to the Past to the first or the last */
+        else if(next?PICK:!PICK){ pick(!next); sound(66); return; }
+    } else if(k&(KA|KSTART)&&card&&PICK){ ((void(*)(void))F_LINKSTOP)(); R32(A_MODE)=SOLOMAGIC; }
+    ((void(*)(void))F_MENUKEYS)();
 }
