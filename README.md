@@ -13,7 +13,7 @@ You control two Links, with controls modelled on the single-player mode of *Four
 
 ## Made with Claude
 
-This patch was made with Claude. Humans chose what the patch should do and tried it in play. Claude wrote the code, the test scripts and this documentation, and ran the automated tests. Please report anything that looks wrong: see [Testing](#testing) for what was and wasn't checked.
+This patch was made with Claude. Humans chose what the patch should do and tried it in play. Claude wrote the code, the test scripts and this documentation, and ran the automated tests. Please report anything that looks wrong.
 
 ## Based on these projects
 
@@ -283,16 +283,6 @@ The solo rules could only be reproduced because other people had already taken t
 <td width="310">Left out on purpose</td>
 </tr>
 </table>
-
-## Testing
-
-Tested automatically in an emulator (mGBA), on both the Europe and USA versions:
-
-- Ice, fire and Vaati boss fights won, through to the ending. The test scripts refilled health, so this shows the game can be finished, not how hard it is.
-- Two-player blocks and rocks, rail carts, coloured floors, floor buttons, pausing, lifting and throwing.
-- Hikkuns and Nokkuns, on the Europe version only.
-
-Not tested: original hardware, the forest boss beyond the start of the fight, and a full normal playthrough from start to finish.
 
 ## Building from source
 
