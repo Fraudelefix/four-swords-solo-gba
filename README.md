@@ -321,7 +321,7 @@ The Europe version is currently being tested in real gameplay. The USA version h
 - Europe: [four_swords_solo_EU.bps](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_EU.bps)
 - USA: [four_swords_solo_USA.bps](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_USA.bps)
 
-### 3. Apply it
+### 3. Apply the patch
 
 Always apply the patch to a clean ROM, even when updating a patch.
 
