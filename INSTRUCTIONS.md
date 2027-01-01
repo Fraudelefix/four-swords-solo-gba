@@ -13,7 +13,10 @@ The Japanese version is not supported.
 
 ## 2. Download the patch
 
-From the [latest release](https://github.com/Fraudelefix/four-swords-solo-gba/releases/latest), take the file for your version: `EU` or `USA`.
+- Europe: [four_swords_solo_EU.bps](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_EU.bps)
+- USA: [four_swords_solo_USA.bps](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_USA.bps)
+
+The `.ips` versions are in the [patches folder](patches), and dated versions are on the [releases page](https://github.com/Fraudelefix/four-swords-solo-gba/releases).
 
 Prefer the **`.bps`** file. It refuses to apply to the wrong ROM. The **`.ips`** file doesn't check anything, and gives you a broken game if the ROM is wrong.
 
