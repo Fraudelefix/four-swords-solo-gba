@@ -37,7 +37,7 @@ The solo rules could only be reproduced because other people had already taken t
 | Switch between the two Links | ❌ | ✅ | ✅ | L |
 | Partner follows you | ❌ | ✅ | ✅ | |
 | Whistle to call the partner back | ❌ | ✅ | ✅ | Hold L. The DS uses X |
-| The waiting Link sits down | ❌ | ✅ | ✅ | Looks very close to the DS. It uses a seated pose already in the GBA game, as the DS animation isn't in it |
+| The waiting Link sits down | ❌ | ✅ | 🟡 | Looks very close to the DS. It uses a seated pose already in the GBA game, as the DS animation isn't in it |
 | "YOU" marker when you switch | ❌ | ✅ | ✅ | |
 | Choose the partner's colour | ❌ | ✅ | ✅ | In the pause menu |
 | Partner cannot be hurt while following | ❌ | ✅ | ✅ | |
