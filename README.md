@@ -4,7 +4,13 @@ Play the **Four Swords** half of *The Legend of Zelda: A Link to the Past & Four
 
 You control two Links, with controls modelled on the single-player mode of *Four Swords Anniversary Edition* (Nintendo DSi). The stages, items and bosses are the ones from the GBA game: none of the DS version's extra content is added.
 
-![Walking up to the other Link, carrying him, throwing him](docs/lift_the_other_link.png)
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/forest.png" alt="Green Link carrying the red Link in the forest"><br><b>Forest:</b> carry and throw your partner</td>
+<td align="center" width="33%"><img src="docs/fire.png" alt="Both Links riding a rail cart over lava"><br><b>Fire:</b> ride the rail cart together</td>
+<td align="center" width="33%"><img src="docs/ice.png" alt="Red Link on a red path while the green Link sits and waits"><br><b>Ice:</b> follow the path only one Link can see</td>
+</tr>
+</table>
 
 **No ROM is included here, and none will be provided.** You need your own copy of the game.
 
