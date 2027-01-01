@@ -6,9 +6,9 @@ You control two Links, with controls modelled on the single-player mode of *Four
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="docs/forest.png" alt="Green Link carrying the red Link in the forest"><br><b>Forest:</b> carry and throw your partner</td>
-<td align="center" width="33%"><img src="docs/fire.png" alt="Both Links riding a rail cart over lava"><br><b>Fire:</b> ride the rail cart together</td>
-<td align="center" width="33%"><img src="docs/ice.png" alt="Red Link on a red path while the green Link sits and waits"><br><b>Ice:</b> follow the path only one Link can see</td>
+<td align="center" valign="top" width="33%"><img src="docs/forest.png" alt="Green Link carrying the red Link in the forest"><br><b>Forest:</b> carry and throw your partner</td>
+<td align="center" valign="top" width="33%"><img src="docs/fire.png" alt="Both Links riding a rail cart over lava"><br><b>Fire:</b> ride the rail cart together</td>
+<td align="center" valign="top" width="33%"><img src="docs/ice.png" alt="Red Link on a red path while the green Link sits and waits"><br><b>Ice:</b> each Link sees his own path</td>
 </tr>
 </table>
 
