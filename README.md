@@ -8,7 +8,7 @@ You control two Links, with controls modelled on the single-player mode of *Four
 
 **No ROM is included here, and none will be provided.** You need your own copy of the game.
 
-- **Download:** [Europe patch](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_EU.bps) · [USA patch](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_USA.bps) · [all releases](https://github.com/Fraudelefix/four-swords-solo-gba/releases)
+- **Download:** [Europe patch](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_EU.bps) · [USA patch](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_USA.bps)
 - **Jump to:** [Features compared](#features-gba-ds-and-this-patch) · [Instructions](#instructions) · [Controls](#controls) · [Tips](#tips) · [Problems](#problems)
 
 ## Made with Claude
