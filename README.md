@@ -314,16 +314,16 @@ You need a clean, unpatched dump of your own cartridge.
 
 The Japanese version is not supported.
 
+The Europe version is currently being tested in real gameplay. The USA version has not been yet.
+
 ### 2. Download the patch
 
 - Europe: [four_swords_solo_EU.bps](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_EU.bps)
 - USA: [four_swords_solo_USA.bps](https://github.com/Fraudelefix/four-swords-solo-gba/raw/main/patches/four_swords_solo_USA.bps)
 
-Dated versions are on the [releases page](https://github.com/Fraudelefix/four-swords-solo-gba/releases).
-
-A `.bps` patch refuses to apply to the wrong ROM, so you can't break anything by picking the wrong file.
-
 ### 3. Apply it
+
+Always apply the patch to a clean ROM, even when updating a patch.
 
 **On a web browser**
 
@@ -333,11 +333,11 @@ A `.bps` patch refuses to apply to the wrong ROM, so you can't break anything by
 
 **On Windows**
 
-Use Floating IPS (Flips): choose **Apply Patch**, then select the `.bps` file and your clean ROM.
-
-Keep your clean ROM. To update, apply the new patch to the **clean** ROM again, never to one that is already patched.
-
-CRC32 of a correctly patched ROM: Europe `B3F193BB`, USA `7879DBE0`.
+1. Download [Floating IPS (Flips)](https://github.com/Alcaro/Flips).
+2. Open Floating IPS (Flips).
+3. Choose **Apply Patch**.
+4. Select the `.bps` file, then your clean ROM.
+5. Save the new ROM.
 
 ### 4. Play
 
