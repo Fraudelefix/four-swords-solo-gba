@@ -31,51 +31,258 @@ The solo rules could only be reproduced because other people had already taken t
 
 ### Solo play
 
-| Feature | GBA original | DS Anniversary Edition | This patch | Notes |
-|---|:---:|:---:|:---:|---|
-| Play alone | ❌ | ✅ | ✅ | |
-| Switch between the two Links | ❌ | ✅ | ✅ | L |
-| Partner follows you | ❌ | ✅ | ✅ | |
-| Whistle to call the partner back | ❌ | ✅ | ✅ | Hold L. The DS uses X |
-| The waiting Link sits down | ❌ | ✅ | 🟡 | Looks very close to the DS. It uses a seated pose already in the GBA game, as the DS animation isn't in it |
-| "YOU" marker when you switch | ❌ | ✅ | ✅ | |
-| Choose the partner's colour | ❌ | ✅ | ✅ | In the pause menu |
-| Partner cannot be hurt while following | ❌ | ✅ | ✅ | |
-| Shared health | ❌ | ✅ | ✅ | |
-| Shared power, defence and speed boosts | ❌ | ✅ | ✅ | |
-| Shared keys while walking together | ❌ | ✅ | ✅ | |
-| Enemies go for the Link you control | ❌ | ✅ | ✅ | |
-| Lift and throw the other Link | ✅ | ✅ | ✅ | Separate first, as on DS |
+<table>
+<tr>
+<th width="230" align="left">Feature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="90" align="center">GBA original</th>
+<th width="120" align="center">DS Anniversary Edition</th>
+<th width="80" align="center">This patch</th>
+<th width="310" align="left">Notes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+</tr>
+<tr>
+<td width="230">Play alone</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Switch between the two Links</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310">L</td>
+</tr>
+<tr>
+<td width="230">Partner follows you</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Whistle to call the partner back</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310">Hold L. The DS uses X</td>
+</tr>
+<tr>
+<td width="230">The waiting Link sits down</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">🟡</td>
+<td width="310">Looks very close to the DS. It uses a seated pose already in the GBA game, as the DS animation isn't in it</td>
+</tr>
+<tr>
+<td width="230">"YOU" marker when you switch</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Choose the partner's colour</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310">In the pause menu</td>
+</tr>
+<tr>
+<td width="230">Partner cannot be hurt while following</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Shared health</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Shared power, defence and speed boosts</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Shared keys while walking together</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Enemies go for the Link you control</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Lift and throw the other Link</td>
+<td width="90" align="center">✅</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310">Separate first, as on DS</td>
+</tr>
+</table>
 
 ### Puzzles that need two players
 
-| Feature | GBA original | DS Anniversary Edition | This patch | Notes |
-|---|:---:|:---:|:---:|---|
-| Partner helps with big blocks and rocks | ❌ | ✅ | ✅ | |
-| Partner pulls the other side of a Hikkun | ❌ | ✅ | ✅ | |
-| Partner slashes a thrown Nokkun | ❌ | ✅ | ✅ | |
-| Partner boards and pumps the rail cart | ❌ | ✅ | ✅ | |
-| Double damage on breakable barriers, together | ❌ | ✅ | 🟡 | Only blows that land in step count double |
-| Coloured floors match the Link you control | ❌ | ✅ | ✅ | |
-| Boss parts and effects match the Link you control | ❌ | ✅ | ✅ | |
-| Room layouts unsuited to solo play are left out | ❌ | ✅ | ❌ | One layout and one map section can still appear. Which ones is only recorded in the DS game's data |
-| Solo versions of some character dialogue | ❌ | ✅ | ❌ | That text isn't in the GBA game |
+<table>
+<tr>
+<th width="230" align="left">Feature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="90" align="center">GBA original</th>
+<th width="120" align="center">DS Anniversary Edition</th>
+<th width="80" align="center">This patch</th>
+<th width="310" align="left">Notes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+</tr>
+<tr>
+<td width="230">Partner helps with big blocks and rocks</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Partner pulls the other side of a Hikkun</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Partner slashes a thrown Nokkun</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Partner boards and pumps the rail cart</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Double damage on breakable barriers, together</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">🟡</td>
+<td width="310">Only blows that land in step count double</td>
+</tr>
+<tr>
+<td width="230">Coloured floors match the Link you control</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Boss parts and effects match the Link you control</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Room layouts unsuited to solo play are left out</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">❌</td>
+<td width="310">One layout and one map section can still appear. Which ones is only recorded in the DS game's data</td>
+</tr>
+<tr>
+<td width="230">Solo versions of some character dialogue</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">❌</td>
+<td width="310">That text isn't in the GBA game</td>
+</tr>
+</table>
 
 "❌" in the GBA column means the original leaves it to a second human player.
 
 ### Display, multiplayer and content
 
-| Feature | GBA original | DS Anniversary Edition | This patch | Notes |
-|---|:---:|:---:|:---:|---|
-| Both Links' items on screen | ❌ | ✅ | ✅ | Only the active item has a coloured ring |
-| Map and radar on a second screen | ➖ | ✅ | ➖ | Hold or tap Select instead |
-| Wider picture | ❌ | ✅ | ❌ | |
-| Multiplayer | ✅ cable | ✅ wireless | ❌ | The patch takes over the link cable. Keep an unpatched copy for link cable multiplayer |
-| Medals of Courage | ✅ | 🟡 | ✅ | On DS, multiplayer only. Kept here because *A Link to the Past* uses them |
-| Works with the *A Link to the Past* save | ✅ | ➖ | ✅ | That half of the cartridge is untouched |
-| Realm of Memories stages | ❌ | ✅ | ❌ | Left out on purpose |
-| Hero's Trial stages | ❌ | ✅ | ❌ | Left out on purpose |
-| DS sound, title screen and file menu changes | ❌ | ✅ | ❌ | Left out on purpose |
+<table>
+<tr>
+<th width="230" align="left">Feature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+<th width="90" align="center">GBA original</th>
+<th width="120" align="center">DS Anniversary Edition</th>
+<th width="80" align="center">This patch</th>
+<th width="310" align="left">Notes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+</tr>
+<tr>
+<td width="230">Both Links' items on screen</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">✅</td>
+<td width="310">Only the active item has a coloured ring</td>
+</tr>
+<tr>
+<td width="230">Map and radar on a second screen</td>
+<td width="90" align="center">➖</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">➖</td>
+<td width="310">Hold or tap Select instead</td>
+</tr>
+<tr>
+<td width="230">Wider picture</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">❌</td>
+<td width="310"></td>
+</tr>
+<tr>
+<td width="230">Multiplayer</td>
+<td width="90" align="center">✅ cable</td>
+<td width="120" align="center">✅ wireless</td>
+<td width="80" align="center">❌</td>
+<td width="310">The patch takes over the link cable. Keep an unpatched copy for link cable multiplayer</td>
+</tr>
+<tr>
+<td width="230">Medals of Courage</td>
+<td width="90" align="center">✅</td>
+<td width="120" align="center">🟡</td>
+<td width="80" align="center">✅</td>
+<td width="310">On DS, multiplayer only. Kept here because <em>A Link to the Past</em> uses them</td>
+</tr>
+<tr>
+<td width="230">Works with the <em>A Link to the Past</em> save</td>
+<td width="90" align="center">✅</td>
+<td width="120" align="center">➖</td>
+<td width="80" align="center">✅</td>
+<td width="310">That half of the cartridge is untouched</td>
+</tr>
+<tr>
+<td width="230">Realm of Memories stages</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">❌</td>
+<td width="310">Left out on purpose</td>
+</tr>
+<tr>
+<td width="230">Hero's Trial stages</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">❌</td>
+<td width="310">Left out on purpose</td>
+</tr>
+<tr>
+<td width="230">DS sound, title screen and file menu changes</td>
+<td width="90" align="center">❌</td>
+<td width="120" align="center">✅</td>
+<td width="80" align="center">❌</td>
+<td width="310">Left out on purpose</td>
+</tr>
+</table>
 
 ## Testing
 
