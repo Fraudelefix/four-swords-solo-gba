@@ -70,7 +70,7 @@ The solo rules could only be reproduced because other people had already taken t
 | Both Links' items on screen | ❌ | ✅ | ✅ | Only the active item has a coloured ring |
 | Map and radar on a second screen | ➖ | ✅ | ➖ | Hold or tap Select instead |
 | Wider picture | ❌ | ✅ | ❌ | |
-| Multiplayer | ✅ cable | ✅ wireless | ❌ | The patch takes over the link cable. Keep an unpatched copy for multiplayer |
+| Multiplayer | ✅ cable | ✅ wireless | ❌ | The patch takes over the link cable. Keep an unpatched copy for link cable multiplayer |
 | Medals of Courage | ✅ | 🟡 | ✅ | On DS, multiplayer only. Kept here because *A Link to the Past* uses them |
 | Works with the *A Link to the Past* save | ✅ | ➖ | ✅ | That half of the cartridge is untouched |
 | Realm of Memories stages | ❌ | ✅ | ❌ | Left out on purpose |
